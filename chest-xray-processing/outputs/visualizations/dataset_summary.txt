@@ -1,0 +1,34 @@
+============================================================
+CHEST X-RAY DATASET SUMMARY REPORT
+============================================================
+
+TRAIN SET:
+  Total Images: 5216
+  NORMAL: 1341 (25.71%)
+  PNEUMONIA: 3875 (74.29%)
+
+TEST SET:
+  Total Images: 624
+  NORMAL: 234 (37.50%)
+  PNEUMONIA: 390 (62.50%)
+
+VAL SET:
+  Total Images: 16
+  NORMAL: 8 (50.00%)
+  PNEUMONIA: 8 (50.00%)
+
+============================================================
+OVERALL STATISTICS:
+  Total Images: 5856
+  Total NORMAL: 1583 (27.03%)
+  Total PNEUMONIA: 4273 (72.97%)
+  Class Ratio (P/N): 2.70
+============================================================
+
+IMAGE STATISTICS (Sample):
+  Average Width: 1487 pixels
+  Average Height: 1130 pixels
+  Average File Size: 257.59 KB
+  Min File Size: 15.28 KB
+  Max File Size: 1047.56 KB
+============================================================

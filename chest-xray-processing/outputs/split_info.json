@@ -1,0 +1,17 @@
+{
+  "train": {
+    "count": 3650,
+    "normal": 939,
+    "pneumonia": 2711
+  },
+  "val": {
+    "count": 783,
+    "normal": 201,
+    "pneumonia": 582
+  },
+  "test": {
+    "count": 783,
+    "normal": 201,
+    "pneumonia": 582
+  }
+}
