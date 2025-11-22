@@ -1,0 +1,42 @@
+# Image files (too large for git)
+train_images/
+test_images/
+*.png
+*.jpg
+*.jpeg
+
+# Large CSV files (original datasets)
+train.csv
+test.csv
+sample_submission.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
